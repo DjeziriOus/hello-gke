@@ -1,7 +1,4 @@
-# Intégration continue (CI) : vérifie chaque modification AVANT qu'elle n'arrive en production.
-#  - sur chaque pull request ;
-#  - sur chaque push d'une branche autre que main ;
-#  - appelée par le workflow de déploiement (workflow_call) avant de livrer main.
+
 name: CI
 
 on:
